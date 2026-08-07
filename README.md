@@ -7,3 +7,14 @@ The framework replaces the channel-mixing MLP blocks of ResMLP with **Kolmogorov
   <img src="https://github.com/mehizelali/reskan_model/blob/main/reskan.png" alt="ResKAN Architecture" width="600"/>
 </p>
 
+@thesis{mehizel2025reskan,
+  author      = {Mehizel, Ali},
+  title       = {ResKAN: Scalable Kolmogorov-Arnold Networks for Deep Image Recognition},
+  year        = {2025},
+  month       = sep,
+  school      = {National Higher School of Statistics and Applied Economics},
+  type        = {Master's thesis},
+  doi         = {10.13140/RG.2.2.31745.72809},
+  url         = {https://doi.org/10.13140/RG.2.2.31745.72809},
+  advisor     = {Asri, Ayoub}
+}
